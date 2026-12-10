@@ -22,7 +22,7 @@ class Student
         cin>>marks;
     }
 
-    void calculateResult()
+    void calculate()
     {
         if(marks>=40)
         cout<<"Result: Pass "<<endl;
@@ -37,7 +37,7 @@ class Student
         cout<<"Name: "<<name<<endl;
         cout<<"Marks: "<<marks<<endl;
 
-    calculateResult();
+    calculate();
     }
 };
 
